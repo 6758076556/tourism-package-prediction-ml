@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+examples/*.h5
+examples/*.keras
+data/output/

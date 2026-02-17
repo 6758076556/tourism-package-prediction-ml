@@ -11,7 +11,7 @@ import os
 # ===========================================
 # 0. Define the same custom loss used in training
 # ===========================================
-def weighted_binary_crossentropy(y_true, y_pred, pos_weight=2.0):
+def weighted_binary_crossentropy(y_true, y_pred, pos_weight=1.5):
     """
     Weighted binary crossentropy loss for imbalanced datasets.
     Applies higher weight to positive class errors.

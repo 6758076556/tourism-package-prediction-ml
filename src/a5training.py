@@ -55,7 +55,7 @@ X_test_scaled = scaler.transform(X_test)
 # ===========================================
 # 6. Define custom weighted loss
 # ===========================================
-def weighted_binary_crossentropy(y_true, y_pred, pos_weight=2.0):
+def weighted_binary_crossentropy(y_true, y_pred, pos_weight=1.5):
     """
     Weighted binary crossentropy loss for imbalanced datasets.
     Applies higher weight to positive class errors.
@@ -76,10 +76,10 @@ def weighted_binary_crossentropy(y_true, y_pred, pos_weight=2.0):
 print("\nBuilding neural network model...")
 
 model = keras.Sequential([
-    keras.layers.Dense(256, activation='relu', input_shape=(X_train_scaled.shape[1],)),
+    keras.layers.Dense(128, activation='tanh', input_shape=(X_train_scaled.shape[1],)),
     keras.layers.Dropout(0.3),
 
-    keras.layers.Dense(128, activation='tanh'),
+    keras.layers.Dense(64, activation='tanh'),
     keras.layers.Dropout(0.3),
 
     keras.layers.Dense(1, activation='sigmoid')  # binary classification
@@ -100,7 +100,7 @@ model.summary()
 print("\nTraining the model...")
 history = model.fit(
     X_train_scaled, y_train,
-    epochs=100,
+    epochs=50,
     batch_size=32,
     validation_split=0.2,
     verbose=1,

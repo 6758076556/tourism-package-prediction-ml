@@ -1,0 +1,47 @@
+======================================================================
+Model Evaluation Results (Transfer Learning)
+======================================================================
+
+Model: examples/cats_dogs_mobilenetv2_transfer_final.h5
+Test Data: data/archive/test
+Number of test samples: 140
+
+Total parameters: 3,053,890
+Trainable parameters: 791,810
+Non-trainable parameters: 2,262,080
+
+Test Loss: 0.1262
+Test Accuracy: 0.9357 (93.57%)
+
+======================================================================
+Detailed Metrics:
+======================================================================
+Accuracy:     0.9357 (93.57%)
+Precision:    0.9296 (92.96%)
+Recall:       0.9429 (94.29%)
+F1-Score:     0.9362
+Specificity:  0.9286 (92.86%)
+
+Confusion Matrix Breakdown:
+True Positives:  66
+True Negatives:  65
+False Positives: 5
+False Negatives: 4
+
+======================================================================
+Confusion Matrix:
+======================================================================
+[[65  5]
+ [ 4 66]]
+
+======================================================================
+Classification Report:
+======================================================================
+              precision    recall  f1-score   support
+
+        cats     0.9420    0.9286    0.9353        70
+        dogs     0.9296    0.9429    0.9362        70
+
+    accuracy                         0.9357       140
+   macro avg     0.9358    0.9357    0.9357       140
+weighted avg     0.9358    0.9357    0.9357       140

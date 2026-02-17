@@ -1,0 +1,47 @@
+======================================================================
+Model Evaluation Results (Transfer Learning + Extra Layer)
+======================================================================
+
+Model: examples/edit_class6_cats_dogs_mobilenetv2_transfer_final.h5
+Test Data: data/archive/test
+Number of test samples: 140
+
+Total parameters: 3,087,042
+Trainable parameters: 2,030,786
+Non-trainable parameters: 1,056,256
+
+Test Loss: 0.0981
+Test Accuracy: 0.9571 (95.71%)
+
+======================================================================
+Detailed Metrics:
+======================================================================
+Accuracy:     0.9571 (95.71%)
+Precision:    0.9571 (95.71%)
+Recall:       0.9571 (95.71%)
+F1-Score:     0.9571
+Specificity:  0.9571 (95.71%)
+
+Confusion Matrix Breakdown:
+True Positives:  67
+True Negatives:  67
+False Positives: 3
+False Negatives: 3
+
+======================================================================
+Confusion Matrix:
+======================================================================
+[[67  3]
+ [ 3 67]]
+
+======================================================================
+Classification Report:
+======================================================================
+              precision    recall  f1-score   support
+
+        cats     0.9571    0.9571    0.9571        70
+        dogs     0.9571    0.9571    0.9571        70
+
+    accuracy                         0.9571       140
+   macro avg     0.9571    0.9571    0.9571       140
+weighted avg     0.9571    0.9571    0.9571       140
